@@ -1,0 +1,40 @@
+#faq {
+    background-color:#F6F4DC;
+    padding: 60px 0px;
+    position: relative;
+   
+}
+
+#faq h2 {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 40px;
+    position: absolute;
+     left: 10%;
+     top: 30%;
+     max-width: 30%;
+}
+
+.faq-item {
+    max-width: 600px;
+    margin-left: 600px; 
+    margin-top: 10px;
+    background: rgba(255, 255, 255, 0.518);
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.faq-item summary {
+    font-size: 1.3rem;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.faq-item p {
+    margin-top: 15px;
+    padding-left: 10px;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
